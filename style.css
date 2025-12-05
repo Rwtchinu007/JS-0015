@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background: #000;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@property --bgColor {
+  syntax: "<color>";
+  initial-value: pink;
+  inherits: false;
+}
+@keyframes changeBackgroundColor {
+  from {
+    --bgColor: pink;
+    border-radius: 0px;
+    scale: 0.8;
+    transform: translateX(0px);
+  }
+  to {
+    --bgColor: rgb(122, 122, 255);
+    border-radius: 40px;
+    scale: 0.4;
+    transform: translateX(200px);
+  }
+}
+.box {
+  height: 250px;
+  width: 400px;
+  background-color: var(--bgColor);
+  animation: changeBackgroundColor 3s infinite forwards alternate;
+}/*# sourceMappingURL=style.css.map */
